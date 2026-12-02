@@ -10,4 +10,4 @@ puts '# DAY1_1 SOLUTION'
 puts sorted.take(3).reduce(1, :*)
 
 puts '# DAY1_2 SOLUTION'
-puts sorted.drop(3).reduce(1, :*)
+puts sorted.last(3).reduce(1, :*)
