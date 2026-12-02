@@ -7,9 +7,7 @@ numbers = input.split.map(&:to_i)
 sorted = numbers.tally.to_a.sort_by(&:last).map(&:first)
 
 puts '# DAY1_1 SOLUTION'
-first = sorted[...3]
-puts first.reduce(1, :*)
+puts sorted.take(3).reduce(1, :*)
 
 puts '# DAY1_2 SOLUTION'
-last = sorted[-3..]
-puts last.reduce(1, :*)
+puts sorted.drop(3).reduce(1, :*)
